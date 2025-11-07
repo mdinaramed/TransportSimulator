@@ -1,9 +1,9 @@
-package ecoTransport;
+package transport;
 import java.util.*;
-import ecoTransport.transports.*;
-import ecoTransport.visitors.*;
+import transport.transports.*;
+import transport.visitors.*;
 
-public class EcoSimulator {
+public class Simulator {
     public static void main(String[] args) {
         List<Transport> transports = new ArrayList<>();
         transports.add(new Car("Toyota Camry", 120));

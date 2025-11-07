@@ -1,5 +1,5 @@
-package ecoTransport.transports;
-import ecoTransport.visitors.TransportVisitor;
+package transport.transports;
+import transport.visitors.TransportVisitor;
 
 public interface Transport {
     String getName();

@@ -1,10 +1,11 @@
-package ecoTransport.transports;
-import ecoTransport.visitors.TransportVisitor;
+package transport.transports;
+import transport.visitors.TransportVisitor;
 
-public class Car implements Transport{
+public class Bicycle implements Transport{
     private final String name;
     private final double distance;
-    public Car(String name, double distance) {
+
+    public Bicycle(String name, double distance) {
         this.name = name;
         this.distance = distance;
     }

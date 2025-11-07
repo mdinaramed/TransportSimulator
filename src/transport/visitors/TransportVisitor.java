@@ -1,5 +1,5 @@
-package ecoTransport.visitors;
-import ecoTransport.transports.*;
+package transport.visitors;
+import transport.transports.*;
 
 public interface TransportVisitor {
     void visit(Car car);

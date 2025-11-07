@@ -1,7 +1,7 @@
-package ecoTransport.visitors;
+package transport.visitors;
 import java.util.ArrayList;
 import java.util.List;
-import ecoTransport.transports.*;
+import transport.transports.*;
 
 public class ReportVisitor implements TransportVisitor {
     private final List<String> reportLines = new ArrayList<>();

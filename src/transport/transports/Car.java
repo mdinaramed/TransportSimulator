@@ -1,21 +1,15 @@
-package ecoTransport.transports;
-import ecoTransport.visitors.TransportVisitor;
+package transport.transports;
+import transport.visitors.TransportVisitor;
 
-public class Train implements Transport{
+public class Car implements Transport{
     private final String name;
     private final double distance;
-    private final int wagons;
-
-    public Train(String name, double distance, int wagons) {
+    public Car(String name, double distance) {
         this.name = name;
         this.distance = distance;
-        this.wagons = wagons;
     }
     public double getDistance() {
         return distance;
-    }
-    public int getWagons() {
-        return wagons;
     }
 
     @Override
